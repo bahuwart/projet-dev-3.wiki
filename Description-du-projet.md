@@ -1,10 +1,15 @@
 # Description du projet
 
 Design : Figma / MUI
+
 Plan : Trello
+
 Time Management : clockify
+
 Front-end : Vue js
+
 Back-end : Node js
+
 db : MariaDB
 
 ---------------------------------------------------------------------------------------

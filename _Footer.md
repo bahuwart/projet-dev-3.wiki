@@ -1,10 +1,10 @@
 # User Story
 
 
-#en tant que client j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche
+#en tant que client j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche (US de Basil Huwart)
 
 
-#En tant que client j'aimerai pouvoir crée un compte 
+#En tant que client j'aimerai pouvoir crée un compte
 
 
 

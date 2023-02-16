@@ -7,7 +7,7 @@
 
 #### En tant que **client**, j'aimerais pouvoir voir l historique de mes demandes. - Gaëtan Leplae
 
-#### En tant que **administrateur**, j'aimerais pouvoir accéder aux demandes de mes clients. - Martin Hayot
+#### En tant qu'**administrateur**, j'aimerais pouvoir accéder aux demandes de mes clients. - Martin Hayot
 
 
 

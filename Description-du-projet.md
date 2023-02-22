@@ -1,31 +1,32 @@
-# Description du projet
+<h1>Description du projet</h1>
 
-Design : Figma / MUI
+<ins>Design</ins> :Figma / MUI
 
-Plan : Trello
+<ins>Plan</ins> :</ins> Trello
 
-Time Management : clockify
+<ins>Time Management</ins> : clockify
 
-Front-end : Vue js
+<ins>Front-end</ins> : Vue js
 
-Back-end : Node js
+<ins>Back-end</ins> : Node js
 
-db : MariaDB
+<ins>DB</ins> : MariaDB
 
 ---------------------------------------------------------------------------------------
 
-site web pour le studio de mastering/mix Electric city ---> site vitrine/vente de service en ligne
+site web pour le studio de mastering/mix Electric city ===> site vitrine/vente de service en ligne
 
-__FRONTEND__ :
+<ins>__FRONTEND__ :</ins>
 
 Site ergonomique et moderne mettant en valeur le studio Electric city
 
-Espace client et admin
+<ins>__Espace Client__ :</ins>
 
-__BACKEND__ :
+Le client arrive sur la page d'accueil et peut choisir la langue du site (Français, Anglais, Néerlandais).
 
-création de compte ---> [pouvoir choisir le service qui convient le mieux au client, 
-					que le client puisse déposer les pistes audios pour chaque service demandé, 
-						accéder à l'historique des demandes, 
-							voir les demandes en cours et leur avancement]
-admin ---> déposer le mastering du client
+<ins>__Espace Admin__ :</ins>
+
+L'administrateur doit se logger pour accéder à ces droits.
+
+<ins>__BACKEND__ :</ins>
+
